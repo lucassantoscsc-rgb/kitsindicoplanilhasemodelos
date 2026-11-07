@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kit Síndico — Painel de Controle do Síndico</title>
-  <meta name="description" content="Planilha pronta para síndicos: veja o que está atrasado, o que vence e quanto foi gasto em um ou até 100 condomínios. Com exemplo preenchido e passo a passo. Garantia de 7 dias.">
-  <meta name="theme-color" content="#142D4E">
+  <title>Kit Síndico — O painel de um síndico organizado</title>
+  <meta name="description" content="Planilha pronta para síndicos: veja em uma tela o que está atrasado, o que vence e quanto foi gasto, em um ou até 100 condomínios. Com exemplo preenchido e passo a passo. Garantia de 7 dias.">
+  <meta name="theme-color" content="#0B0B0C">
 
   <!-- Domínio final do site (troque aqui se mudar de domínio) -->
   <link rel="canonical" href="https://www.kitsindicocompleto.online/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Kit Síndico — o condomínio inteiro num painel só">
+  <meta property="og:title" content="Kit Síndico — o painel de um síndico organizado">
   <meta property="og:description" content="Planilha pronta para síndicos: tarefas, manutenções, pedidos de moradores, orçamentos e despesas de um ou até 100 condomínios.">
   <meta property="og:url" content="https://www.kitsindicocompleto.online/">
   <meta property="og:image" content="https://www.kitsindicocompleto.online/assets/img/og-image.png?v=3">
@@ -26,9 +26,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
-  <link rel="preload" as="image" href="assets/img/hero-condominio-1200.webp" imagesrcset="assets/img/hero-condominio-800.webp 800w, assets/img/hero-condominio-1200.webp 1200w" imagesizes="(min-width: 960px) 540px, calc(100vw - 32px)" fetchpriority="high">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/landing.css">
 
   <script src="config.js"></script>
   <script>
@@ -47,488 +46,333 @@
 
 <!-- Ícones (SVG sprite) -->
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
-  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M7 7l10 10M17 7L7 17"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9.5h8M8 12.5h5"/></symbol>
-  <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M14.5 4.5a4.5 4.5 0 0 0-5.6 5.8L3.5 15.7a2 2 0 0 0 2.8 2.8l5.4-5.4a4.5 4.5 0 0 0 5.8-5.6l-2.7 2.7-2.6-.5-.5-2.6z"/></symbol>
-  <symbol id="i-receipt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 8h6M9 12h6"/></symbol>
-  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
-  <symbol id="i-building" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 21V5l8-2v18M12 8h8v13M2 21h20"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M7.5 8h1M7.5 12h1M7.5 16h1M15.5 12h1M15.5 16h1"/></symbol>
-  <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></symbol>
-  <symbol id="i-panel" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 9h18M9 21V9"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M13 17v-3M16 17v-5M19 17v-2"/></symbol>
-  <symbol id="i-list" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 6h11M9 12h11M9 18h11"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3.5 6l1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/></symbol>
-  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></symbol>
-  <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M2 6h12v10H2zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2" fill="#fff" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="18" r="2" fill="#fff" stroke="currentColor" stroke-width="2"/></symbol>
-  <symbol id="i-scale" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
-  <symbol id="i-money" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
-  <symbol id="i-layers" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
-  <symbol id="i-bell" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 21h4"/></symbol>
-  <symbol id="i-flag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M7 7l10 10M17 7L7 17"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-swipe" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></symbol>
   <symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 11l9-7 9 7v10h-6v-6H9v6H3z"/></symbol>
-  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11.2 11.8L20 3M16 7l3 3M18.5 4.5l2 2"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11.2 11.8L20 3M16 7l3 3"/></symbol>
   <symbol id="i-folder" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2.5h8.5A1.5 1.5 0 0 1 21 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
-  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
-  <symbol id="i-file" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h8l5 5v13H6zM14 3v5h5"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.5 6.5l8.5 6.5 8.5-6.5"/></symbol>
-  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
   <symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></symbol>
 </svg>
 
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<!-- 1. Barra superior -->
+<!-- Faixa superior -->
 <div class="topbar">
-  <p data-sem-camp><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> Garantia de <span data-bind="garantia">7</span> dias &nbsp;•&nbsp; Acesso imediato por e-mail</p>
-  <p class="topbar__camp" data-camp hidden><strong data-camp-nome>Black Friday</strong> &nbsp;•&nbsp; <span data-camp-oferta></span></p>
-</div>
-
-<header class="site-header">
-  <div class="container">
-    <a class="site-logo" href="#topo" aria-label="Kit Síndico — início"><img class="logo--cor" src="assets/img/logo.webp" width="480" height="109" alt="Kit Síndico — Planilhas e Modelos Prontos"><img class="logo--branco" src="assets/img/logo-branco.webp" width="480" height="109" alt="Kit Síndico — Planilhas e Modelos Prontos"></a>
+  <p data-sem-camp><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> Garantia de <span data-bind="garantia">7</span> dias • Acesso por e-mail logo após a confirmação</p>
+  <div class="topbar__camp" data-camp hidden>
+    <strong data-camp-nome>Black Friday</strong>
+    <span class="topbar__cd" data-countdown aria-live="off">termina em
+      <b data-cd="d">00</b>d <b data-cd="h">00</b>h <b data-cd="m">00</b>m <b data-cd="s">00</b>s
+    </span>
   </div>
-</header>
+</div>
 
 <main id="conteudo">
 
-  <!-- 2. HERO -->
-  <!--
-    HEADLINES PARA TESTE A/B (a usada está marcada com ★):
-    ★ 1. "Saiba o que está atrasado, o que vence e quanto foi gasto. Tudo num painel só."
-      2. "O condomínio inteiro sob controle em uma planilha pronta — sem montar nada do zero."
-      3. "Pare de administrar o condomínio pela memória e pelo WhatsApp."
-      4. "Chegue à prestação de contas com tudo anotado, conferido e no lugar."
-      5. "Um ou 100 condomínios: um painel mostra o que precisa da sua atenção hoje."
-  -->
+  <!-- HERO: promessa, prova e compra na primeira tela -->
   <section class="hero" id="topo">
-    <div class="container hero__grid">
+    <div class="wrap hero__grid">
       <div class="hero__text">
-        <div class="camp-hero" data-camp hidden>
-          <p class="camp-hero__tag" data-camp-nome>Black Friday</p>
-          <p class="camp-hero__offer" data-camp-oferta></p>
-          <div class="countdown" data-countdown aria-live="off">
-            <span class="countdown__label">Termina em</span>
-            <span class="countdown__box"><b data-cd="d">00</b><small>dias</small></span>
-            <span class="countdown__box"><b data-cd="h">00</b><small>horas</small></span>
-            <span class="countdown__box"><b data-cd="m">00</b><small>min</small></span>
-            <span class="countdown__box"><b data-cd="s">00</b><small>seg</small></span>
-          </div>
+        <img class="hero__logo" src="assets/img/logo-branco.webp" width="480" height="109" alt="Kit Síndico — Planilhas e Modelos Prontos">
+        <h1>Este é o painel de um <em>síndico organizado.</em></h1>
+        <p class="hero__sub">Planilha pronta que mostra o que está atrasado, o que vence e quanto foi gasto. Você só preenche.</p>
+      </div>
+
+      <figure class="hero__shot">
+        <picture>
+          <source media="(min-width: 960px)" srcset="assets/img/print-painel.webp" width="1200" height="750">
+          <img src="assets/img/print-situacao.webp" width="700" height="410" fetchpriority="high" decoding="async"
+               alt="Print real do painel: 8 tarefas em aberto, 3 atrasadas, 3 manutenções vencidas, 4 nos próximos 30 dias, 5 solicitações abertas e 3 atrasadas">
+        </picture>
+        <figcaption>Print real da planilha • dados de exemplo</figcaption>
+      </figure>
+
+      <div class="hero__buy">
+        <div class="price">
+          <p class="price__was"><span data-old="completo" hidden></span><span class="price__off" data-desconto="completo" hidden></span></p>
+          <p class="price__now"><small>R$</small><span data-bind="preco-completo">27</span></p>
+          <p class="price__once">Kit Completo + 3 bônus<br>pagamento único</p>
         </div>
-        <p class="eyebrow">Para síndicos moradores e profissionais</p>
-        <h1>Saiba o que está atrasado, o que vence e quanto foi gasto. <span class="hl">Tudo num painel só.</span></h1>
-        <p class="hero__sub">O <strong>Painel de Controle do Síndico</strong> é uma planilha pronta que reúne tarefas, manutenções, pedidos de moradores, orçamentos e despesas — de um condomínio ou de até 100. Você não monta nada: só preenche.</p>
-        <a class="btn btn--cta btn--lg" href="#kit">Ver o que vem no kit <svg class="ic ic--down" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <p class="microcopy">Acesso imediato • Planilha pronta para usar • Garantia de <span data-bind="garantia">7</span> dias</p>
+        <a class="btn btn--lg" href="#ofertas" data-checkout="completo">Quero meu kit agora <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <p class="hero__micro"><span data-bind="pagamento">Pix e cartão</span> • Sem mensalidade • <span data-bind="garantia">7</span> dias de garantia</p>
+        <a class="hero__more" href="#por-dentro">Primeiro quero ver por dentro <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></a>
       </div>
-      <div class="hero__media">
-        <figure class="hero-photo">
-          <img src="assets/img/hero-condominio-1200.webp"
-               srcset="assets/img/hero-condominio-800.webp 800w, assets/img/hero-condominio-1200.webp 1200w"
-               sizes="(min-width: 960px) 540px, calc(100vw - 32px)"
-               width="1200" height="900" fetchpriority="high" decoding="async"
-               alt="Condomínio residencial com torres de apartamentos, piscina e palmeiras">
-          <div class="hero-card hero-card--shot">
-            <p class="hero-card__title"><svg class="ic" aria-hidden="true"><use href="#i-panel"/></svg> Painel de Controle do Síndico</p>
-            <img src="assets/img/print-situacao.webp" width="700" height="410" decoding="async"
-                 alt="Print real do painel: 8 tarefas em aberto, 3 atrasadas, 3 manutenções vencidas, 4 nos próximos 30 dias, 5 solicitações abertas">
-            <p class="hero-card__note">Print real • dados de exemplo</p>
+    </div>
+  </section>
+
+  <!-- Fatos rápidos -->
+  <section class="facts" aria-label="Principais características">
+    <ul class="wrap facts__list">
+      <li><strong>Pronta para usar</strong><span>Não precisa montar nada</span></li>
+      <li><strong>Google Planilhas</strong><span>Gratuito, com uma conta Google</span></li>
+      <li><strong>Até 100 condomínios</strong><span>No mesmo arquivo</span></li>
+      <li><strong>Exemplo preenchido</strong><span>E passo a passo incluído</span></li>
+    </ul>
+  </section>
+
+  <!-- Dor x solução -->
+  <section class="sec" id="dor">
+    <div class="wrap wrap--md">
+      <h2 class="reveal">Você não esquece por descuido. Esquece porque <em class="mark">está tudo espalhado.</em></h2>
+      <p class="lead reveal">Memória, caderno e grupo de WhatsApp não foram feitos para administrar um condomínio. Veja o que muda quando tudo fica num lugar só:</p>
+
+      <div class="ba">
+        <article class="ba__row reveal">
+          <p class="ba__before"><span>Hoje</span>23h, um morador pergunta do conserto do portão. Você não lembra em que pé está.</p>
+          <p class="ba__after"><span>Com o painel</span>Você abre as solicitações e vê o prazo e o status do pedido.</p>
+        </article>
+        <article class="ba__row reveal">
+          <p class="ba__before"><span>Hoje</span>A manutenção fica para depois, até a bomba parar e virar emergência.</p>
+          <p class="ba__after"><span>Com o painel</span>O que venceu e o que vence nos próximos 30 dias aparece antes de virar problema.</p>
+        </article>
+        <article class="ba__row reveal">
+          <p class="ba__before"><span>Hoje</span>Três orçamentos: um no áudio, outro no e-mail, outro em foto. Na hora de comparar, um sumiu.</p>
+          <p class="ba__after"><span>Com o painel</span>As propostas ficam lado a lado, e você mostra ao conselho como escolheu.</p>
+        </article>
+        <article class="ba__row reveal">
+          <p class="ba__before"><span>Hoje</span>“Quanto já gastamos este mês?” Responder toma o seu dia, entre notas e extratos.</p>
+          <p class="ba__after"><span>Com o painel</span>Previsto, realizado, pago e a pagar já somados na tela.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tour pelos prints reais -->
+  <section class="sec sec--tint" id="por-dentro">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Sem enrolação</p>
+        <h2>Veja a planilha por dentro</h2>
+        <p class="lead">Toque em cada aba. São prints reais, com dados de exemplo.</p>
+      </div>
+
+      <div class="tour" data-tour>
+        <div class="tour__tabs" role="group" aria-label="Abas da planilha">
+          <button type="button" class="tour__tab" aria-pressed="true">Painel</button>
+          <button type="button" class="tour__tab" aria-pressed="false">Tarefas</button>
+          <button type="button" class="tour__tab" aria-pressed="false">Manutenções</button>
+          <button type="button" class="tour__tab" aria-pressed="false">Solicitações</button>
+          <button type="button" class="tour__tab" aria-pressed="false">Orçamentos</button>
+          <button type="button" class="tour__tab" aria-pressed="false">Despesas</button>
+          <button type="button" class="tour__tab" aria-pressed="false">Gráficos</button>
+          <button type="button" class="tour__tab" aria-pressed="false">Comece aqui</button>
+        </div>
+
+        <div class="tour__panel">
+          <div class="tour__copy">
+            <h3>A situação inteira em uma tela</h3>
+            <p>Escolha “Todos” ou um condomínio e o mês. Veja tarefas, manutenções e solicitações atrasadas, com o financeiro ao lado.</p>
           </div>
-        </figure>
+          <div class="shot" tabindex="0" role="group" aria-label="Print do painel, role para o lado"><img src="assets/img/print-painel.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Painel geral com tarefas em aberto e atrasadas, manutenções vencidas e a vencer, financeiro do mês e gráficos"></div>
+        </div>
+        <div class="tour__panel" hidden>
+          <div class="tour__copy">
+            <h3>Nada se perde entre uma conversa e outra</h3>
+            <p>Cada tarefa com prazo, prioridade e status. A planilha indica sozinha o que atrasou e o que vence em até 7 dias.</p>
+          </div>
+          <div class="shot" tabindex="0" role="group" aria-label="Print das tarefas, role para o lado"><img src="assets/img/print-tarefas.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Aba de tarefas com prazo, prioridade, status e situação do prazo"></div>
+        </div>
+        <div class="tour__panel" hidden>
+          <div class="tour__copy">
+            <h3>Manutenção com histórico</h3>
+            <p>Saiba o que já foi feito e o que vence nos próximos 30 dias, antes de virar emergência.</p>
+          </div>
+          <div class="shot" tabindex="0" role="group" aria-label="Print das manutenções, role para o lado"><img src="assets/img/print-manutencoes.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Aba de manutenções com histórico"></div>
+        </div>
+        <div class="tour__panel" hidden>
+          <div class="tour__copy">
+            <h3>“Em que pé está?” respondido</h3>
+            <p>Os pedidos dos moradores ficam registrados com prazo e status, sem precisar rolar o WhatsApp.</p>
+          </div>
+          <div class="shot" tabindex="0" role="group" aria-label="Print das solicitações, role para o lado"><img src="assets/img/print-solicitacoes.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Aba de solicitações de moradores com prazo, status e situação"></div>
+        </div>
+        <div class="tour__panel" hidden>
+          <div class="tour__copy">
+            <h3>Compare antes de decidir</h3>
+            <p>As propostas lado a lado. Fica fácil mostrar ao conselho como você escolheu o fornecedor.</p>
+          </div>
+          <div class="shot" tabindex="0" role="group" aria-label="Print dos orçamentos, role para o lado"><img src="assets/img/print-orcamentos.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Aba de orçamentos comparando propostas"></div>
+        </div>
+        <div class="tour__panel" hidden>
+          <div class="tour__copy">
+            <h3>A prestação de contas deixa de ser um susto</h3>
+            <p>Previsto, realizado, pago e a pagar, separados por condomínio.</p>
+          </div>
+          <div class="shot" tabindex="0" role="group" aria-label="Print das despesas, role para o lado"><img src="assets/img/print-despesas.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Aba de despesas com previsto e realizado"></div>
+        </div>
+        <div class="tour__panel" hidden>
+          <div class="tour__copy">
+            <h3>Gráficos prontos para a reunião</h3>
+            <p>Tarefas por status e despesas previstas contra realizadas, por categoria.</p>
+          </div>
+          <div class="shot" tabindex="0" role="group" aria-label="Print dos gráficos, role para o lado"><img src="assets/img/print-painel-graficos.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Gráficos: tarefas por status e despesas previstas versus realizadas por categoria"></div>
+        </div>
+        <div class="tour__panel" hidden>
+          <div class="tour__copy">
+            <h3>Nunca usou planilha assim? Sem problema</h3>
+            <p>A aba “Comece aqui” mostra o passo a passo, e a versão de exemplo preenchida serve de guia.</p>
+          </div>
+          <div class="shot" tabindex="0" role="group" aria-label="Print da aba Comece aqui, role para o lado"><img src="assets/img/print-comece-aqui.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Aba Comece aqui com o passo a passo"></div>
+        </div>
+
+        <p class="tour__hint"><svg class="ic" aria-hidden="true"><use href="#i-swipe"/></svg> Arraste o print para o lado para ver tudo</p>
       </div>
+
+      <p class="center reveal"><a class="btn" href="#ofertas" data-checkout="completo">Quero esse painel por R$<span data-bind="preco-completo">27</span> <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
     </div>
   </section>
 
-  <!-- 3. DOR -->
-  <section class="section section--gray" id="dor">
-    <div class="container narrow">
-      <h2 class="reveal">O WhatsApp do síndico não para. <br class="br-d">E a cabeça também não.</h2>
-      <p class="lead reveal">Se você cuida de um condomínio, provavelmente reconhece pelo menos uma destas cenas:</p>
-      <ul class="pain-list">
-        <li class="reveal"><span class="pain-ic"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><p><strong>23h, o celular apita.</strong> Um morador quer saber do conserto do portão. Você não lembra em que pé está.</p></li>
-        <li class="reveal"><span class="pain-ic"><svg aria-hidden="true"><use href="#i-wrench"/></svg></span><p><strong>A manutenção ficou para depois.</strong> Até que a bomba para, vira emergência e sai mais caro.</p></li>
-        <li class="reveal"><span class="pain-ic"><svg aria-hidden="true"><use href="#i-receipt"/></svg></span><p><strong>Três orçamentos, três lugares.</strong> Um por áudio, outro por e-mail, outro em foto. Na hora de comparar, um sumiu.</p></li>
-        <li class="reveal"><span class="pain-ic"><svg aria-hidden="true"><use href="#i-calendar"/></svg></span><p><strong>A prestação de contas é na semana que vem</strong> e as despesas estão espalhadas em notas, extratos e conversas.</p></li>
-        <li class="reveal"><span class="pain-ic"><svg aria-hidden="true"><use href="#i-question"/></svg></span><p><strong>“Quanto já gastamos este mês?”</strong> O conselho pergunta e você precisa de um dia inteiro para responder.</p></li>
-        <li class="reveal"><span class="pain-ic"><svg aria-hidden="true"><use href="#i-building"/></svg></span><p><strong>Mais de um prédio?</strong> Aí fica fácil confundir qual fornecedor atendeu qual condomínio.</p></li>
-      </ul>
-      <div class="turn reveal">
-        <p class="turn__big">O problema não é você. <br>É a falta de um sistema.</p>
-        <p>Memória, caderno e grupo de WhatsApp não foram feitos para administrar um condomínio. Você precisa de um lugar só, onde tudo fica anotado e o que é urgente aparece sozinho.</p>
+  <!-- Como funciona -->
+  <section class="sec" id="como-funciona">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>Três passos e o painel está funcionando</h2>
       </div>
-    </div>
-  </section>
-
-  <!-- 4. MECANISMO -->
-  <section class="section" id="como-funciona">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Como funciona</p>
-        <h2>Conheça o Painel de Controle do Síndico</h2>
-        <p class="lead">Uma única planilha. Você registra cada coisa uma vez, e o painel mostra o que precisa da sua atenção.</p>
-      </div>
-
       <ol class="steps">
-        <li class="step reveal">
-          <span class="step__n" aria-hidden="true">1</span>
-          <div>
-            <h3>Cadastre</h3>
-            <p>Informe seus condomínios e fornecedores. Uma vez só.</p>
-          </div>
-        </li>
-        <li class="step reveal">
-          <span class="step__n" aria-hidden="true">2</span>
-          <div>
-            <h3>Registre</h3>
-            <p>Anote tarefas, manutenções, pedidos de moradores, orçamentos e despesas, cada um na sua aba.</p>
-          </div>
-        </li>
-        <li class="step reveal">
-          <span class="step__n" aria-hidden="true">3</span>
-          <div>
-            <h3>Acompanhe</h3>
-            <p>Abra o painel, escolha o condomínio (ou “Todos”) e o mês. Pronto: está tudo ali.</p>
-          </div>
-        </li>
+        <li class="reveal"><b aria-hidden="true">1</b><div><h3>Faça sua cópia</h3><p>Receba o acesso por e-mail e copie a planilha para a sua conta Google.</p></div></li>
+        <li class="reveal"><b aria-hidden="true">2</b><div><h3>Cadastre e registre</h3><p>Informe condomínios e fornecedores uma vez. Depois, anote cada coisa na sua aba.</p></div></li>
+        <li class="reveal"><b aria-hidden="true">3</b><div><h3>Abra o painel</h3><p>Escolha o condomínio e o mês. O que precisa da sua atenção está ali.</p></div></li>
       </ol>
-
-      <!-- Visualização: abas alimentam o painel -->
-      <div class="flow reveal" aria-label="As abas de controle alimentam o painel geral">
-        <div class="flow__tabs">
-          <span>Tarefas</span><span>Manutenções</span><span>Solicitações</span><span>Fornecedores</span><span>Orçamentos</span><span>Despesas</span>
-        </div>
-        <div class="flow__arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></div>
-        <figure class="flow__panel flow__panel--shot">
-          <a href="assets/img/print-painel.webp" target="_blank" rel="noopener" aria-label="Ampliar o painel geral"><img src="assets/img/print-painel-indicadores.webp" width="1200" height="520" loading="lazy" decoding="async"
-               alt="Painel geral real da planilha: 8 tarefas em aberto, 3 atrasadas, 3 manutenções vencidas, 4 nos próximos 30 dias e o financeiro do mês"></a>
-          <figcaption>Painel geral de verdade, com dados de exemplo (fictícios)</figcaption>
-        </figure>
-      </div>
-
-      <!-- Equação de valor: facilidade -->
-      <ul class="ease">
-        <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg><div><strong>Já vem pronto</strong><span>Não precisa montar nada do zero.</span></div></li>
-        <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><div><strong>Exemplo preenchido</strong><span>Veja como fica antes de usar a versão limpa.</span></div></li>
-        <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><div><strong>Passo a passo</strong><span>A aba “Comece aqui” guia quem nunca usou planilha.</span></div></li>
-        <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg><div><strong>Comece hoje</strong><span>Acesso imediato depois da confirmação.</span></div></li>
-      </ul>
     </div>
   </section>
 
-  <!-- 5. O QUE TEM DENTRO -->
-  <section class="section section--gray" id="kit">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">O que tem dentro</p>
-        <h2>Cada aba resolve uma dor da rotina</h2>
-        <p class="lead">Planilha “Kit Síndico Organizado”, feita para o Google Planilhas. Vem em duas versões: uma limpa, para você usar, e uma de exemplo, já preenchida.</p>
-      </div>
-
-      <div class="cards">
-        <article class="card card--wide reveal">
-          <span class="card__ic"><svg aria-hidden="true"><use href="#i-panel"/></svg></span>
-          <h3>Painel geral: a situação do condomínio em uma tela</h3>
-          <ul class="checks">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Escolha “Todos” ou um condomínio, a data de referência e o mês financeiro.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Veja tarefas em aberto e atrasadas, manutenções vencidas e as previstas para os próximos 30 dias, solicitações abertas e atrasadas.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Valores do mês: previsto, realizado, diferença, pago e a pagar.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Gráficos de tarefas por status e de despesas previstas × realizadas.</li>
-          </ul>
-          <a class="kit-shot" href="assets/img/print-painel.webp" target="_blank" rel="noopener" aria-label="Ampliar o painel geral">
-            <img src="assets/img/print-painel.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Print real do Painel geral com indicadores, financeiro do mês e gráficos">
-          </a>
-        </article>
-
-        <article class="card reveal">
-          <span class="card__ic"><svg aria-hidden="true"><use href="#i-list"/></svg></span>
-          <h3>Tarefas</h3>
-          <p>Nada se perde entre uma conversa e outra. O que atrasou aparece no painel.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card__ic"><svg aria-hidden="true"><use href="#i-wrench"/></svg></span>
-          <h3>Manutenções com histórico</h3>
-          <p>Saiba o que já foi feito e o que vence nos próximos 30 dias, antes de virar emergência.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card__ic"><svg aria-hidden="true"><use href="#i-users"/></svg></span>
-          <h3>Solicitações de moradores</h3>
-          <p>Responda “em que pé está?” sem precisar rolar o WhatsApp.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card__ic"><svg aria-hidden="true"><use href="#i-truck"/></svg></span>
-          <h3>Fornecedores</h3>
-          <p>Quem atende o condomínio, reunido num lugar só.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card__ic"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>
-          <h3>Orçamentos</h3>
-          <p>Compare as propostas lado a lado antes de decidir e mostre ao conselho como escolheu.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card__ic"><svg aria-hidden="true"><use href="#i-money"/></svg></span>
-          <h3>Despesas</h3>
-          <p>Previsto, realizado, pago e a pagar. A prestação de contas deixa de ser um susto.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card__ic"><svg aria-hidden="true"><use href="#i-building"/></svg></span>
-          <h3>Resumo por condomínio</h3>
-          <p>Cada prédio com sua própria visão. Até <strong>100 condomínios</strong> no mesmo arquivo, ideal para síndico profissional.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card__ic"><svg aria-hidden="true"><use href="#i-bell"/></svg></span>
-          <h3>Alertas automáticos</h3>
-          <p>Atrasos, prazos vencendo, inconsistências e duplicidades. Sempre com rótulo em texto, não só cor.</p>
-        </article>
-        <article class="card reveal">
-          <span class="card__ic"><svg aria-hidden="true"><use href="#i-flag"/></svg></span>
-          <h3>Aba “Comece aqui”</h3>
-          <p>Passo a passo para quem tem conhecimento básico de planilhas. É só copiar e começar a usar.</p>
-        </article>
-      </div>
-
-      <!-- Galeria: prints reais da planilha, preenchida com dados de exemplo fictícios (1200x750) -->
-      <h3 class="gallery-title reveal">Veja por dentro</h3>
-      <div class="gallery" role="list">
-        <figure class="reveal" role="listitem"><a href="assets/img/print-painel.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem"><img src="assets/img/print-painel.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Painel geral com tarefas em aberto e atrasadas, manutenções vencidas e a vencer, financeiro do mês e gráficos"></a><figcaption>Painel geral</figcaption></figure>
-        <figure class="reveal" role="listitem"><a href="assets/img/print-tarefas.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem"><img src="assets/img/print-tarefas.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Aba de tarefas com prazo, status e situação do prazo (atrasada, vence em até 7 dias)"></a><figcaption>Tarefas</figcaption></figure>
-        <figure class="reveal" role="listitem"><a href="assets/img/print-manutencoes.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem"><img src="assets/img/print-manutencoes.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Print da aba de manutenções com histórico"></a><figcaption>Manutenções</figcaption></figure>
-        <figure class="reveal" role="listitem"><a href="assets/img/print-solicitacoes.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem"><img src="assets/img/print-solicitacoes.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Aba de solicitações de moradores com prazo, status e situação"></a><figcaption>Solicitações</figcaption></figure>
-        <figure class="reveal" role="listitem"><a href="assets/img/print-orcamentos.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem"><img src="assets/img/print-orcamentos.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Print da aba de orçamentos comparando propostas"></a><figcaption>Orçamentos</figcaption></figure>
-        <figure class="reveal" role="listitem"><a href="assets/img/print-despesas.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem"><img src="assets/img/print-despesas.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Print da aba de despesas com previsto e realizado"></a><figcaption>Despesas</figcaption></figure>
-        <figure class="reveal" role="listitem"><a href="assets/img/print-painel-graficos.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem"><img src="assets/img/print-painel-graficos.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Gráficos do painel: tarefas por status e despesas previstas versus realizadas por categoria"></a><figcaption>Gráficos</figcaption></figure>
-        <figure class="reveal" role="listitem"><a href="assets/img/print-comece-aqui.webp" target="_blank" rel="noopener" aria-label="Ampliar imagem"><img src="assets/img/print-comece-aqui.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Aba Comece aqui com o passo a passo para começar a usar a planilha"></a><figcaption>Comece aqui</figcaption></figure>
-      </div>
-
-      <p class="gallery-note reveal">Prints da planilha preenchida com dados de exemplo (condomínios e valores fictícios).</p>
-
-      <p class="center reveal"><a class="btn btn--cta" href="#ofertas">Ver opções e preços <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
-    </div>
-  </section>
-
-  <!-- 6. PARA QUEM É -->
-  <section class="section" id="para-quem">
-    <div class="container">
-      <div class="section-head reveal">
-        <h2>É para você?</h2>
-      </div>
+  <!-- Para quem é -->
+  <section class="sec sec--tint" id="para-quem">
+    <div class="wrap">
+      <div class="head reveal"><h2>É para você?</h2></div>
       <div class="fit">
-        <div class="fit__col fit__col--yes reveal">
-          <h3>É para você se…</h3>
+        <div class="fit__col reveal">
+          <h3>Sim, se você…</h3>
           <ul>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>É <strong>síndico morador</strong> e quer parar de depender da memória e do WhatsApp.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>É <strong>síndico profissional</strong> e cuida de vários condomínios ao mesmo tempo.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>É <strong>subsíndico ou do conselho</strong> e quer acompanhar contas e manutenções.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Quer parecer (e estar) organizado diante dos moradores.</span></li>
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span>É <strong>síndico morador</strong> e quer parar de depender da memória e do WhatsApp.</span></li>
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span>É <strong>síndico profissional</strong> e cuida de vários condomínios ao mesmo tempo.</span></li>
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span>É <strong>subsíndico ou do conselho</strong> e quer acompanhar contas e manutenções.</span></li>
           </ul>
         </div>
         <div class="fit__col fit__col--no reveal">
-          <h3>Não é para você se…</h3>
+          <h3>Não, se você…</h3>
           <ul>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span>Procura um aplicativo com mensalidade e acesso para os moradores.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span>Quer um sistema que emita boletos ou faça a contabilidade.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span>Não tem acesso a computador ou celular com internet para preencher a planilha.</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span>Espera orientação jurídica ou contábil. O kit é apoio administrativo.</span></li>
+            <li><svg class="ic ic--no" aria-hidden="true"><use href="#i-x"/></svg><span>Procura um aplicativo com mensalidade e acesso para os moradores.</span></li>
+            <li><svg class="ic ic--no" aria-hidden="true"><use href="#i-x"/></svg><span>Quer um sistema que emita boletos ou faça a contabilidade.</span></li>
+            <li><svg class="ic ic--no" aria-hidden="true"><use href="#i-x"/></svg><span>Espera orientação jurídica ou contábil. O kit é apoio administrativo.</span></li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 7. BÔNUS -->
-  <section class="section section--navy" id="bonus">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow eyebrow--light">Exclusivo da oferta Completa</p>
-        <h2>3 ferramentas extras para o resto da rotina</h2>
-        <p class="lead">Por <strong>R$<span data-bind="diferenca">10</span> a mais</strong>, você leva os três. Dá cerca de <span data-bind="por-bonus">R$3,33</span> por bônus.</p>
-      </div>
-
-      <div class="bonus-list">
-        <article class="bonus reveal">
-          <div class="bonus__head">
-            <span class="bonus__ic"><svg aria-hidden="true"><use href="#i-home"/></svg></span>
-            <div>
-              <p class="bonus__tag">Bônus 1 • Exclusivo da oferta Completa</p>
-              <h3>Kit de Boas-Vindas ao Morador</h3>
-            </div>
-          </div>
-          <p class="bonus__problem"><strong>Resolve:</strong> todo morador novo faz as mesmas perguntas, e cada um recebe uma resposta diferente.</p>
-          <ul class="checks checks--light">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Manual do morador editável (Word e PDF), com exemplo preenchido.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>5 mensagens prontas para WhatsApp.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Checklist de integração do novo morador.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Cartão de contatos úteis.</li>
-          </ul>
-        </article>
-
-        <article class="bonus reveal">
-          <div class="bonus__head">
-            <span class="bonus__ic"><svg aria-hidden="true"><use href="#i-key"/></svg></span>
-            <div>
-              <p class="bonus__tag">Bônus 2 • Exclusivo da oferta Completa</p>
-              <h3>Controle de Chaves e Equipamentos</h3>
-            </div>
-          </div>
-          <p class="bonus__problem"><strong>Resolve:</strong> “quem pegou a chave da casa de máquinas?” e ninguém sabe responder.</p>
-          <ul class="checks checks--light">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Planilha que registra quem retirou cada chave, controle ou ferramenta e quando devolveu.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Painel de itens disponíveis, em uso, atrasados e em manutenção.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Lista de pendências e conferência automática de erros.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Guia rápido em PDF.</li>
-          </ul>
-        </article>
-
-        <article class="bonus reveal">
-          <div class="bonus__head">
-            <span class="bonus__ic"><svg aria-hidden="true"><use href="#i-folder"/></svg></span>
-            <div>
-              <p class="bonus__tag">Bônus 3 • Exclusivo da oferta Completa</p>
-              <h3>Organizador de Documentos Digitais</h3>
-            </div>
-          </div>
-          <p class="bonus__problem"><strong>Resolve:</strong> ata, contrato, apólice… quando você precisa, está “em algum lugar” do computador ou do celular.</p>
-          <ul class="checks checks--light">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Estrutura de pastas pronta, com 10 categorias (atas, financeiro, contratos, manutenções, seguros e outras).</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Guia de organização em PDF.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Padrão de nomes de arquivos.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Índice de documentos em planilha.</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Checklist mensal.</li>
-          </ul>
-        </article>
-      </div>
-
-      <p class="center reveal"><a class="btn btn--cta" href="#ofertas">Quero o kit com os 3 bônus <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
-    </div>
-  </section>
-
-  <!-- 8. OFERTAS -->
-  <section class="section section--gray" id="ofertas" aria-labelledby="ofertas-titulo">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Escolha sua opção</p>
-        <h2 id="ofertas-titulo">Comece a organizar hoje</h2>
-        <p class="lead">Pagamento único. Os arquivos chegam no seu e-mail logo após a confirmação.</p>
+  <!-- Ofertas -->
+  <section class="sec sec--dark" id="ofertas" aria-labelledby="ofertas-titulo">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow eyebrow--gold" data-camp hidden><span data-camp-nome>Black Friday</span></p>
+        <h2 id="ofertas-titulo">Escolha seu kit e comece hoje</h2>
+        <p class="lead">Pagamento único, sem mensalidade. O acesso chega no seu e-mail logo após a confirmação.</p>
       </div>
 
       <p class="urgency" id="urgencia" hidden></p>
-      <div class="countdown countdown--center" data-countdown data-camp hidden aria-live="off">
-        <span class="countdown__label">Termina em</span>
-        <span class="countdown__box"><b data-cd="d">00</b><small>dias</small></span>
-        <span class="countdown__box"><b data-cd="h">00</b><small>horas</small></span>
-        <span class="countdown__box"><b data-cd="m">00</b><small>min</small></span>
-        <span class="countdown__box"><b data-cd="s">00</b><small>seg</small></span>
+      <div class="cd" data-countdown data-camp hidden aria-live="off">
+        <span class="cd__box"><b data-cd="d">00</b><small>dias</small></span>
+        <span class="cd__box"><b data-cd="h">00</b><small>horas</small></span>
+        <span class="cd__box"><b data-cd="m">00</b><small>min</small></span>
+        <span class="cd__box"><b data-cd="s">00</b><small>seg</small></span>
       </div>
 
       <div class="offers">
-        <!-- Card COMPLETO (recomendado) -->
+        <!-- COMPLETO -->
         <article class="offer offer--main" aria-labelledby="of-completo">
           <p class="offer__badge" data-bind="selo">Recomendado</p>
-          <h3 id="of-completo" class="offer__name">Kit Síndico Completo</h3>
-          <p class="offer__desc">Kit + 3 bônus para toda a rotina do condomínio</p>
-          <img class="offer__shot" src="assets/img/print-painel.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Print real do Painel geral da planilha incluída">
-          <p class="offer__price">
-            <span class="offer__was"><span class="offer__old" data-old="completo" hidden></span><span class="offer__off" data-desconto="completo" hidden></span></span>
-            <span class="offer__cur">R$</span><span class="offer__val" data-bind="preco-completo">27</span>
-            <span class="offer__once">pagamento único</span>
-          </p>
-          <p class="offer__contrast"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg><span>Só R$<span data-bind="diferenca">10</span> a mais que o Essencial: cerca de <span data-bind="por-bonus">R$3,33</span> por bônus.</span></p>
-          <ul class="offer__list">
-            <li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Painel de Controle do Síndico</strong>: tudo do condomínio numa tela</span></li>
-            <li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span>Versão limpa + versão de exemplo preenchida</span></li>
-            <li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span>Até 100 condomínios no mesmo arquivo</span></li>
-            <li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span>Alertas automáticos e aba “Comece aqui”</span></li>
-            <li class="is-bonus"><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Bônus 1:</strong> Kit de Boas-Vindas ao Morador. Recebe o morador sem repetir as mesmas explicações.</span></li>
-            <li class="is-bonus"><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Bônus 2:</strong> Controle de Chaves e Equipamentos. Sabe quem está com cada chave.</span></li>
-            <li class="is-bonus"><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Bônus 3:</strong> Organizador de Documentos Digitais. Cada documento no seu lugar.</span></li>
+          <h3 id="of-completo">Kit Síndico Completo</h3>
+          <p class="offer__desc">O painel + 3 ferramentas para o resto da rotina</p>
+
+          <div class="price price--card">
+            <p class="price__was"><span data-old="completo" hidden></span><span class="price__off" data-desconto="completo" hidden></span></p>
+            <p class="price__now"><small>R$</small><span data-bind="preco-completo">27</span></p>
+            <p class="price__once">pagamento único</p>
+          </div>
+
+          <ul class="list">
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Painel de Controle do Síndico</strong>: tudo do condomínio numa tela</span></li>
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span>Versão limpa + versão de exemplo preenchida</span></li>
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span>Até 100 condomínios no mesmo arquivo</span></li>
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span>Alertas automáticos e aba “Comece aqui”</span></li>
           </ul>
-          <a class="btn btn--cta btn--lg btn--block" href="#ofertas" data-checkout="completo">Quero o Kit Completo <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <p class="offer__fine"><span data-bind="pagamento">Pix e cartão</span> • Acesso enviado por e-mail logo após a confirmação</p>
+
+          <p class="offer__plus">+ 3 bônus: só R$<span data-bind="diferenca">10</span> a mais que o Essencial</p>
+          <ul class="bonus">
+            <li><span class="bonus__ic"><svg aria-hidden="true"><use href="#i-home"/></svg></span><span><strong>Kit de Boas-Vindas ao Morador</strong> Receba o morador novo sem repetir as mesmas explicações.</span></li>
+            <li><span class="bonus__ic"><svg aria-hidden="true"><use href="#i-key"/></svg></span><span><strong>Controle de Chaves e Equipamentos</strong> Saiba quem pegou cada chave e quando devolveu.</span></li>
+            <li><span class="bonus__ic"><svg aria-hidden="true"><use href="#i-folder"/></svg></span><span><strong>Organizador de Documentos Digitais</strong> Ata, contrato e apólice, cada um no seu lugar.</span></li>
+          </ul>
+
+          <details class="more">
+            <summary>O que vem em cada bônus <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="more__body">
+              <h4>Kit de Boas-Vindas ao Morador</h4>
+              <p>Manual do morador editável (Word e PDF) com exemplo preenchido, 5 mensagens prontas para WhatsApp, checklist de integração e cartão de contatos úteis.</p>
+              <h4>Controle de Chaves e Equipamentos</h4>
+              <p>Planilha que registra quem retirou cada chave, controle ou ferramenta e quando devolveu, painel de itens disponíveis, em uso, atrasados e em manutenção, lista de pendências, conferência automática de erros e guia rápido em PDF.</p>
+              <h4>Organizador de Documentos Digitais</h4>
+              <p>Estrutura de pastas pronta com 10 categorias, guia de organização em PDF, padrão de nomes de arquivos, índice de documentos em planilha e checklist mensal.</p>
+            </div>
+          </details>
+
+          <a class="btn btn--lg btn--block" href="#ofertas" data-checkout="completo">Quero o Kit Completo <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="offer__fine"><span data-bind="pagamento">Pix e cartão</span> • Acesso por e-mail logo após a confirmação</p>
         </article>
 
-        <!-- Card ESSENCIAL -->
+        <!-- ESSENCIAL -->
         <article class="offer offer--alt" aria-labelledby="of-essencial">
-          <h3 id="of-essencial" class="offer__name">Kit Síndico Essencial</h3>
-          <p class="offer__desc">Só a planilha principal</p>
-          <img class="offer__shot" src="assets/img/print-painel.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Print real do Painel geral da planilha incluída">
-          <p class="offer__price">
-            <span class="offer__was"><span class="offer__old" data-old="essencial" hidden></span><span class="offer__off" data-desconto="essencial" hidden></span></span>
-            <span class="offer__cur">R$</span><span class="offer__val" data-bind="preco-essencial">17</span>
-            <span class="offer__once">pagamento único</span>
-          </p>
-          <ul class="offer__list">
-            <li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Painel de Controle do Síndico</strong>: tudo do condomínio numa tela</span></li>
-            <li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span>Versão limpa + versão de exemplo preenchida</span></li>
-            <li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span>Até 100 condomínios no mesmo arquivo</span></li>
-            <li><svg class="ic ok" aria-hidden="true"><use href="#i-check"/></svg><span>Alertas automáticos e aba “Comece aqui”</span></li>
-            <li class="is-out"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span>Kit de Boas-Vindas ao Morador <em>(não incluído)</em></span></li>
-            <li class="is-out"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span>Controle de Chaves e Equipamentos <em>(não incluído)</em></span></li>
-            <li class="is-out"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span>Organizador de Documentos Digitais <em>(não incluído)</em></span></li>
+          <h3 id="of-essencial">Kit Síndico Essencial</h3>
+          <p class="offer__desc">Só a planilha principal, sem os bônus</p>
+
+          <div class="price price--card price--sm">
+            <p class="price__was"><span data-old="essencial" hidden></span><span class="price__off" data-desconto="essencial" hidden></span></p>
+            <p class="price__now"><small>R$</small><span data-bind="preco-essencial">17</span></p>
+            <p class="price__once">pagamento único</p>
+          </div>
+
+          <ul class="list">
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Painel de Controle do Síndico</strong> completo</span></li>
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span>Versão limpa + versão de exemplo preenchida</span></li>
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span>Até 100 condomínios no mesmo arquivo</span></li>
+            <li><svg class="ic ic--ok" aria-hidden="true"><use href="#i-check"/></svg><span>Alertas automáticos e aba “Comece aqui”</span></li>
+            <li class="is-out"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg><span>Sem os 3 bônus</span></li>
           </ul>
-          <a class="btn btn--outline btn--block" href="#ofertas" data-checkout="essencial">Quero só o Kit</a>
-          <p class="offer__fine"><span data-bind="pagamento">Pix e cartão</span> • Acesso enviado por e-mail logo após a confirmação</p>
+
+          <a class="btn btn--ghost btn--block" href="#ofertas" data-checkout="essencial">Quero só o Essencial</a>
+          <p class="offer__fine"><span data-bind="pagamento">Pix e cartão</span> • Acesso por e-mail logo após a confirmação</p>
         </article>
       </div>
-
-      <!-- Tabela comparativa -->
-      <div class="compare reveal">
-        <table>
-          <caption>Comparação entre as ofertas</caption>
-          <thead>
-            <tr><th scope="col">O que você recebe</th><th scope="col">Essencial</th><th scope="col" class="col-main">Completo</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="row">Painel de Controle do Síndico (planilha completa)</th><td><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td><td class="col-main"><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td></tr>
-            <tr><th scope="row">Versão limpa + exemplo preenchido</th><td><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td><td class="col-main"><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td></tr>
-            <tr><th scope="row">Até 100 condomínios e alertas automáticos</th><td><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td><td class="col-main"><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td></tr>
-            <tr><th scope="row">Kit de Boas-Vindas ao Morador</th><td><svg class="ic no" role="img" aria-label="Não incluído"><use href="#i-x"/></svg></td><td class="col-main"><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td></tr>
-            <tr><th scope="row">Controle de Chaves e Equipamentos</th><td><svg class="ic no" role="img" aria-label="Não incluído"><use href="#i-x"/></svg></td><td class="col-main"><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td></tr>
-            <tr><th scope="row">Organizador de Documentos Digitais</th><td><svg class="ic no" role="img" aria-label="Não incluído"><use href="#i-x"/></svg></td><td class="col-main"><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td></tr>
-            <tr><th scope="row">Garantia de <span data-bind="garantia">7</span> dias</th><td><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td><td class="col-main"><svg class="ic ok" role="img" aria-label="Incluído"><use href="#i-check"/></svg></td></tr>
-            <tr class="row-price"><th scope="row">Preço (pagamento único)</th><td>R$<span data-bind="preco-essencial">17</span></td><td class="col-main">R$<span data-bind="preco-completo">27</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <p class="offer-guarantee reveal"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> As duas opções têm garantia de <span data-bind="garantia">7</span> dias. Se não servir para você, devolvemos o valor pago.</p>
     </div>
   </section>
 
-  <!-- 9. GARANTIA -->
-  <section class="section" id="garantia">
-    <div class="container guarantee reveal">
-      <svg class="seal" viewBox="0 0 200 200" role="img" aria-labelledby="seal-t">
-        <title id="seal-t">Selo de garantia</title>
-        <defs><path id="seal-arc" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
-        <circle cx="100" cy="100" r="96" fill="#142D4E"/>
-        <circle cx="100" cy="100" r="86" fill="none" stroke="#F5A524" stroke-width="2" stroke-dasharray="4 5"/>
-        <circle cx="100" cy="100" r="58" fill="#168A87"/>
-        <text font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#fff"><textPath href="#seal-arc" startOffset="2%">GARANTIA • SATISFAÇÃO OU REEMBOLSO •</textPath></text>
-        <text x="100" y="104" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="46" font-weight="800" fill="#fff" data-bind="garantia">7</text>
-        <text x="100" y="128" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#fff">DIAS</text>
-      </svg>
+  <!-- Garantia -->
+  <section class="sec" id="garantia">
+    <div class="wrap wrap--md guarantee reveal">
+      <span class="guarantee__seal" aria-hidden="true"><b data-bind="garantia">7</b><small>dias</small></span>
       <div>
         <h2>Teste por <span data-bind="garantia">7</span> dias. Sem risco.</h2>
-        <p>Baixe, abra e comece a preencher com os dados do seu condomínio. Se dentro de <span data-bind="garantia">7</span> dias você achar que o kit não é para você, é só pedir o reembolso por e-mail e você recebe de volta o valor integral.</p>
-        <p>Sem letras miúdas e sem precisar explicar o motivo.</p>
+        <p>Abra a planilha e comece a preencher com os dados do seu condomínio. Se dentro de <span data-bind="garantia">7</span> dias achar que não é para você, peça o reembolso por e-mail e receba o valor integral de volta, sem precisar explicar o motivo.</p>
       </div>
     </div>
   </section>
 
-  <!-- 10. PROVA SOCIAL (oculta até ter depoimentos reais em config.js) -->
-  <section class="section section--gray" id="depoimentos" hidden>
-    <div class="container">
-      <div class="section-head reveal">
-        <h2>Quem já usa</h2>
-      </div>
+  <!-- Prova social (oculta até ter depoimentos reais em config.js) -->
+  <section class="sec sec--tint" id="depoimentos" hidden>
+    <div class="wrap">
+      <div class="head reveal"><h2>Quem já usa</h2></div>
       <div class="testimonials" id="depoimentos-lista"></div>
     </div>
   </section>
 
-  <!-- 11. SOBRE O CRIADOR (oculta até preencher config.js) -->
-  <section class="section" id="autor" hidden>
-    <div class="container narrow author reveal">
-      <img id="autor-foto" src="data:," width="160" height="160" loading="lazy" decoding="async" alt="" hidden>
+  <!-- Sobre o criador (oculta até preencher config.js) -->
+  <section class="sec" id="autor" hidden>
+    <div class="wrap wrap--md author reveal">
+      <img id="autor-foto" src="data:," width="120" height="120" loading="lazy" decoding="async" alt="" hidden>
       <div>
         <p class="eyebrow">Quem criou o kit</p>
         <h2 id="autor-nome"></h2>
@@ -537,83 +381,82 @@
     </div>
   </section>
 
-  <!-- 12. FAQ -->
-  <section class="section section--gray" id="faq">
-    <div class="container narrow">
-      <div class="section-head reveal">
-        <h2>Perguntas frequentes</h2>
-      </div>
+  <!-- FAQ -->
+  <section class="sec sec--tint" id="faq">
+    <div class="wrap wrap--md">
+      <div class="head reveal"><h2>Perguntas frequentes</h2></div>
       <div class="faq">
         <details>
-          <summary>Preciso saber mexer em planilha?</summary>
-          <div class="faq__a"><p>Não precisa ser expert. Se você sabe abrir um arquivo e digitar numa célula, consegue usar. A aba “Comece aqui” mostra o passo a passo, e a versão de exemplo preenchida serve de guia.</p></div>
+          <summary>Preciso saber mexer em planilha? <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p>Não precisa ser expert. Se você sabe abrir um arquivo e digitar numa célula, consegue usar. A aba “Comece aqui” mostra o passo a passo, e a versão de exemplo preenchida serve de guia.</p>
         </details>
         <details>
-          <summary>Em qual programa funciona?</summary>
-          <div class="faq__a"><p>A planilha foi feita para o <strong>Google Planilhas</strong>, que é gratuito: basta ter uma conta Google. Você faz uma cópia para a sua conta e começa a usar. Ela também pode ser baixada e aberta em outros programas, mas fórmulas e formatações podem se comportar de forma diferente.</p></div>
+          <summary>Em qual programa funciona? <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p>A planilha foi feita para o <strong>Google Planilhas</strong>, que é gratuito: basta ter uma conta Google. Você faz uma cópia para a sua conta e começa a usar. Ela também pode ser baixada e aberta em outros programas, mas fórmulas e formatações podem se comportar de forma diferente.</p>
         </details>
         <details>
-          <summary>Serve para mais de um condomínio?</summary>
-          <div class="faq__a"><p>Sim. A planilha gerencia até 100 condomínios no mesmo arquivo. No painel você escolhe “Todos” ou um condomínio específico, e a aba Resumo por Condomínio mostra cada um separadamente.</p></div>
+          <summary>Funciona no celular? <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p>Sim. Pelo app Google Planilhas você consulta e edita no celular. Para preencher muitos dados de uma vez, o computador é mais confortável. Os guias em PDF podem ser lidos no celular normalmente.</p>
         </details>
         <details>
-          <summary>Como recebo?</summary>
-          <div class="faq__a"><p>Logo após a confirmação do pagamento, o acesso aos arquivos é enviado para o e-mail informado na compra. Se não encontrar, confira a caixa de spam ou escreva para <a data-bind-mail href="#">[EMAIL_SUPORTE]</a>.</p></div>
+          <summary>Como recebo? <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p>Logo após a confirmação do pagamento, o acesso aos arquivos é enviado para o e-mail informado na compra. Se não encontrar, confira a caixa de spam ou escreva para <a data-bind-mail href="#">[EMAIL_SUPORTE]</a>.</p>
         </details>
         <details>
-          <summary>Funciona no celular?</summary>
-          <div class="faq__a"><p>Sim. Pelo app Google Planilhas você consulta e edita no celular. Para preencher muitos dados de uma vez, o computador é mais confortável. Os guias em PDF podem ser lidos no celular normalmente.</p></div>
+          <summary>Serve para mais de um condomínio? <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p>Sim. A planilha gerencia até 100 condomínios no mesmo arquivo. No painel você escolhe “Todos” ou um condomínio específico, e a aba Resumo por Condomínio mostra cada um separadamente.</p>
         </details>
         <details>
-          <summary>E se eu não gostar?</summary>
-          <div class="faq__a"><p>Você tem <span data-bind="garantia">7</span> dias de garantia. Peça o reembolso por e-mail dentro desse prazo e receba de volta o valor integral, sem precisar explicar o motivo.</p></div>
+          <summary>Tem mensalidade? <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p>Não. Você paga uma vez e recebe os arquivos. Não há mensalidade nem renovação.</p>
         </details>
         <details>
-          <summary>Qual a diferença entre as ofertas?</summary>
-          <div class="faq__a"><p>O <strong>Essencial</strong> (R$<span data-bind="preco-essencial">17</span>) traz só a planilha Kit Síndico. O <strong>Completo</strong> (R$<span data-bind="preco-completo">27</span>) traz a mesma planilha e mais 3 bônus: Kit de Boas-Vindas ao Morador, Controle de Chaves e Equipamentos e Organizador de Documentos Digitais. A diferença é de R$<span data-bind="diferenca">10</span>.</p></div>
+          <summary>Qual a diferença entre os kits? <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p>O <strong>Essencial</strong> (R$<span data-bind="preco-essencial">17</span>) traz só a planilha principal. O <strong>Completo</strong> (R$<span data-bind="preco-completo">27</span>) traz a mesma planilha e mais 3 bônus: Kit de Boas-Vindas ao Morador, Controle de Chaves e Equipamentos e Organizador de Documentos Digitais. A diferença é de R$<span data-bind="diferenca">10</span>.</p>
         </details>
         <details>
-          <summary>É pagamento único?</summary>
-          <div class="faq__a"><p>Sim. Você paga uma vez e recebe os arquivos. Não há mensalidade nem renovação.</p></div>
+          <summary>E se eu não gostar? <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p>Você tem <span data-bind="garantia">7</span> dias de garantia. Peça o reembolso por e-mail dentro desse prazo e receba de volta o valor integral, sem precisar explicar o motivo.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <!-- 13. CTA FINAL -->
-  <section class="section section--navy final" id="final">
-    <div class="container narrow center reveal">
-      <h2>O condomínio sob controle, a partir de hoje</h2>
-      <ul class="recap">
-        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Veja num painel o que está atrasado, o que vence e quanto foi gasto.</li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Modelo pronto, com exemplo preenchido e passo a passo.</li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><span data-bind="garantia">7</span> dias de garantia: se não servir, seu dinheiro volta.</span></li>
-      </ul>
-      <figure class="final__shot"><img src="assets/img/print-painel.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Print real do Painel geral do Kit Síndico"><figcaption>Print real • dados de exemplo (fictícios)</figcaption></figure>
-      <a class="btn btn--cta btn--lg" href="#ofertas" data-checkout="completo"><span>Quero o Kit Completo por R$<span data-bind="preco-completo">27</span></span> <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <!-- CTA final -->
+  <section class="sec sec--dark final" id="final">
+    <div class="wrap wrap--md center reveal">
+      <h2>O WhatsApp vai apitar de novo. <em>Desta vez, a resposta já está aberta na sua frente.</em></h2>
+      <div class="price price--center">
+        <p class="price__was"><span data-old="completo" hidden></span><span class="price__off" data-desconto="completo" hidden></span></p>
+        <p class="price__now"><small>R$</small><span data-bind="preco-completo">27</span></p>
+        <p class="price__once">Kit Completo + 3 bônus • pagamento único</p>
+      </div>
+      <a class="btn btn--lg" href="#ofertas" data-checkout="completo">Quero meu kit agora <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <p class="final__note"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> <span data-bind="garantia">7</span> dias de garantia: se não servir, seu dinheiro volta.</p>
       <p class="final__alt"><a href="#ofertas" data-checkout="essencial">Prefiro só o Kit Essencial por R$<span data-bind="preco-essencial">17</span></a></p>
     </div>
   </section>
 
 </main>
 
-<!-- 14. RODAPÉ -->
+<!-- Rodapé -->
 <footer class="footer">
-  <div class="container">
+  <div class="wrap">
     <img class="footer__logo" src="assets/img/logo-branco.webp" width="480" height="109" loading="lazy" decoding="async" alt="Kit Síndico — Planilhas e Modelos Prontos">
-    <p class="footer__disclaimer">Este material é de apoio administrativo e não substitui contabilidade nem assessoria jurídica.</p>
+    <p>Este material é de apoio administrativo e não substitui contabilidade nem assessoria jurídica.</p>
     <nav class="footer__links" aria-label="Links legais">
       <a data-legal="privacidade" href="#" hidden>Política de privacidade</a>
       <a data-legal="termos" href="#" hidden>Termos de uso</a>
       <a data-bind-mail href="#" hidden>Contato: <span data-bind="email">[EMAIL_SUPORTE]</span></a>
     </nav>
-    <p class="footer__copy">© <span id="ano">2026</span> Kit Síndico. Google Planilhas é marca do Google LLC; este produto não é afiliado ao Google. Foto do topo: Lia Angg / Unsplash.</p>
+    <p class="footer__copy">© <span id="ano">2026</span> Kit Síndico. Google Planilhas é marca do Google LLC; este produto não é afiliado ao Google.</p>
   </div>
 </footer>
 
-<!-- 15. CTA FIXO MOBILE -->
+<!-- Barra fixa no celular: preço e compra sempre à mão -->
 <div class="sticky-cta" id="sticky-cta" aria-hidden="true">
-  <a class="btn btn--cta btn--block" href="#ofertas" tabindex="-1"><span>Kit Completo por R$<span data-bind="preco-completo">27</span></span> <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <p class="sticky-cta__price"><small data-old="completo" hidden></small><b>R$<span data-bind="preco-completo">27</span></b></p>
+  <a class="btn" href="#ofertas" data-checkout="completo" tabindex="-1">Quero meu kit <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 </div>
 
 </body>

@@ -289,6 +289,20 @@
     if (fin) new IntersectionObserver(function (en) { onFinal = en[0].isIntersecting; update(); }).observe(fin);
   }
 
+  // Tour pelos prints: cada botão mostra o painel de mesmo índice
+  $$("[data-tour]").forEach(function (tour) {
+    var tabs = $$(".tour__tab", tour);
+    var panels = $$(".tour__panel", tour);
+    var bar = $(".tour__tabs", tour);
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener("click", function () {
+        tabs.forEach(function (t, j) { t.setAttribute("aria-pressed", j === i ? "true" : "false"); });
+        panels.forEach(function (p, j) { p.hidden = j !== i; });
+        bar.scrollTo({ left: tab.offsetLeft - bar.offsetLeft - 16, behavior: "smooth" });
+      });
+    });
+  });
+
   // Fade-in ao rolar (CSS já respeita prefers-reduced-motion)
   var reveals = $$(".reveal");
   if (hasIO) {

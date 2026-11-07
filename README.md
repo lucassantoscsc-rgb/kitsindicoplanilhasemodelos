@@ -7,7 +7,8 @@ index.html            página
 privacidade.html      política de privacidade (/privacidade)
 termos.html           termos de uso (/termos)
 config.js             TUDO que você precisa alterar (links, preços, pixel, textos opcionais)
-assets/css/styles.css estilos (mobile-first)
+assets/css/landing.css estilos da página de vendas (mobile-first)
+assets/css/styles.css estilos das páginas legais
 assets/js/main.js     preenchimento a partir do config, rastreamento, UTMs, CTA fixo
 assets/img/           imagens (placeholders .svg até você enviar as reais)
 vercel.json / netlify.toml  cabeçalhos de cache
@@ -46,7 +47,7 @@ Salve em `assets/img/` com estes nomes (WebP; troque a extensão `.svg` → `.we
 
 | Arquivo | Dimensão | Uso |
 |---|---|---|
-| `hero-condominio-*.webp` | 1200 × 900 e 800 × 600 | foto do topo (já colocada: Lia Angg / Unsplash) |
+| `hero-condominio-*.webp` | 1200 × 900 e 800 × 600 | foto da versão anterior do topo (fora de uso) |
 | `print-painel.webp` | 1200 × 750 | galeria |
 | `print-tarefas.webp` | 1200 × 750 | galeria |
 | `print-manutencoes.webp` | 1200 × 750 | galeria |

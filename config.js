@@ -36,7 +36,7 @@ window.KIT_CONFIG = {
 
   // Urgência REAL (ex.: "Preço de lançamento válido até 10/11").
   // Vazio = nenhuma mensagem de urgência na página.
-  urgencia: "Preço de Black Friday válido até 30/11 (domingo), às 23h59.",
+  urgencia: "Preço de Black Friday válido até 30/11 (segunda-feira), às 23h59.",
 
   // Campanha com prazo real. Depois de "fim", a página esconde sozinha a faixa,
   // o selo de desconto, o preço riscado e a urgência (os preços acima NÃO mudam
