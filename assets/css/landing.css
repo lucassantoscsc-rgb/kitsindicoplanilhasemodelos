@@ -116,7 +116,6 @@ h3 { font-size: 20px; line-height: 1.25; font-weight: 800; letter-spacing: -.01e
 .hero__shot figcaption { margin-top: 7px; color: var(--on-dark-2); font-size: 12.5px; text-align: center; }
 .hero__buy { display: grid; gap: 12px; }
 .hero__micro { color: var(--on-dark-2); font-size: 13.5px; text-align: center; }
-.hero__more { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 6px; color: #fff; font-size: 15px; font-weight: 700; }
 
 /* ---------- Preço ---------- */
 .price { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 12px; }
@@ -345,7 +344,6 @@ h3 { font-size: 20px; line-height: 1.25; font-weight: 800; letter-spacing: -.01e
   .hero__logo { width: 150px; margin-bottom: 30px; }
   .hero__sub { font-size: 19px; }
   .hero__micro { text-align: left; }
-  .hero__more { justify-content: flex-start; padding-left: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
