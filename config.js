@@ -16,8 +16,8 @@ window.KIT_CONFIG = {
   },
 
   // ---- Preços (número, em reais) ---------------------------
-  // Black Friday 2026: preços promocionais. Preços normais: 17 e 27.
-  // Ao fim da campanha, volte para 17 e 27 (e altere também na Cakto).
+  // Preços fixos desde 12/2026 (mantidos após a Black Friday).
+  // Se mudar aqui, mude também na Cakto (total do checkout = preço + taxa de R$0,99).
   precos: {
     essencial: 14.9,
     completo: 19.9
@@ -26,8 +26,8 @@ window.KIT_CONFIG = {
   // Preço anterior REAL (se nunca existiu, deixe vazio).
   // Quando preenchido, aparece riscado no card ("De R$X").
   precoAnterior: {
-    essencial: 17, // preço praticado antes da Black Friday
-    completo: 27
+    essencial: "",
+    completo: ""
   },
 
   // ---- Oferta ------------------------------------------------
@@ -36,15 +36,13 @@ window.KIT_CONFIG = {
 
   // Urgência REAL (ex.: "Preço de lançamento válido até 10/11").
   // Vazio = nenhuma mensagem de urgência na página.
-  urgencia: "Preço de Black Friday válido até 30/11 (segunda-feira), às 23h59.",
+  urgencia: "",
 
   // Campanha com prazo real. Depois de "fim", a página esconde sozinha a faixa,
   // o selo de desconto, o preço riscado e a urgência (os preços acima NÃO mudam
   // sozinhos: altere-os aqui e na Cakto). Para desligar, use: campanha: null
-  campanha: {
-    nome: "Black Friday",
-    fim: "2026-11-30T23:59:59-03:00"
-  },
+  // Ex.: campanha: { nome: "Black Friday", fim: "2026-11-30T23:59:59-03:00" }
+  campanha: null,
 
   // Mostrar o selo "Mais vendido" no lugar de "Recomendado"?
   // Só mude para true se isso for verdade.
