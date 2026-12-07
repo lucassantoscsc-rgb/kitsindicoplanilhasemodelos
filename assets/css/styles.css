@@ -3,29 +3,29 @@
    Mobile-first. Tokens no :root.
    ========================================================= */
 :root {
-  --teal: #168A87;        /* principal (decorativo / textos grandes) */
-  --teal-700: #10706D;    /* verde para texto pequeno (AA em branco) */
-  --teal-50: #E6F4F3;
-  --navy: #142D4E;        /* títulos e fundos de destaque */
-  --navy-800: #0F2340;
-  --gray: #F1F3F6;
-  --line: #DDE2E9;
-  --text: #1D2939;
-  --muted: #4F5D70;
+  --teal: #0B7A70;        /* principal (decorativo / textos grandes) */
+  --teal-700: #0B7A70;    /* verde para texto pequeno (AA em branco) */
+  --teal-50: #E3F3F1;
+  --navy: #0F2742;        /* títulos e fundos de destaque */
+  --navy-800: #0A1D33;
+  --gray: #F4F6F9;
+  --line: #E2E7EE;
+  --text: #0F1B2D;
+  --muted: #5A6878;
   --off: #6B7584;         /* "não incluído" (AA em branco) */
-  --cta: #F5A524;         /* âmbar: texto navy sobre âmbar ≈ 6,8:1 */
+  --cta: #F5A623;         /* âmbar: texto navy sobre âmbar ≈ 6,8:1 */
   --cta-hover: #FFB83D;
-  --red: #B42318;
-  --red-50: #FDECEA;
-  --amber-50: #FFF4DE;
+  --red: #B3261E;
+  --red-50: #FCE8E6;
+  --amber-50: #FFF4DC;
   --amber-ink: #8A5300;
   --white: #fff;
 
   --radius: 14px;
   --radius-lg: 20px;
-  --shadow: 0 1px 2px rgba(20,45,78,.06), 0 8px 24px rgba(20,45,78,.08);
-  --shadow-lg: 0 2px 4px rgba(20,45,78,.06), 0 24px 48px rgba(20,45,78,.16);
-  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --shadow: 0 1px 2px rgba(15,27,45,.06), 0 8px 24px rgba(15,27,45,.08);
+  --shadow-lg: 0 2px 4px rgba(15,27,45,.06), 0 24px 48px rgba(15,27,45,.16);
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --gutter: 16px;
   --sticky-h: 0px;
 }
@@ -43,7 +43,7 @@ body {
   padding-bottom: var(--sticky-h);
 }
 img { max-width: 100%; height: auto; display: block; }
-h1, h2, h3 { color: var(--navy); line-height: 1.2; margin: 0 0 .5em; letter-spacing: -.01em; }
+h1, h2, h3 { font-family: "Manrope", var(--font); color: var(--navy); line-height: 1.2; margin: 0 0 .5em; letter-spacing: -.01em; }
 h1 { font-size: clamp(1.85rem, 6.6vw, 3.1rem); font-weight: 800; letter-spacing: -.02em; }
 h2 { font-size: clamp(1.55rem, 5.2vw, 2.35rem); font-weight: 800; }
 h3 { font-size: 1.15rem; font-weight: 700; }
@@ -291,7 +291,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 
 /* ---------- Garantia ---------- */
 .guarantee { display: grid; gap: 24px; justify-items: center; text-align: center; max-width: 900px; }
-.seal { width: 170px; height: 170px; filter: drop-shadow(0 10px 20px rgba(20,45,78,.2)); }
+.seal { width: 170px; height: 170px; filter: drop-shadow(0 10px 20px rgba(15,27,45,.2)); }
 .guarantee p { color: var(--muted); }
 
 /* ---------- Depoimentos ---------- */
@@ -333,7 +333,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 .final__alt a:hover { color: #fff; }
 
 /* ---------- Rodapé ---------- */
-.footer { background: #0B1A30; color: #B6C2D2; padding: 36px 0 40px; font-size: .88rem; text-align: center; }
+.footer { background: #0A1D33; color: #B6C2D2; padding: 36px 0 40px; font-size: .88rem; text-align: center; }
 .footer p { margin: 0 0 12px; }
 .footer__logo { height: 52px; width: auto; margin: 0 auto 20px; }
 .footer__disclaimer { color: #E1E7EF; font-weight: 600; }
@@ -344,7 +344,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 .sticky-cta {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
   padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom));
-  background: rgba(255,255,255,.97); border-top: 1px solid var(--line); box-shadow: 0 -6px 20px rgba(20,45,78,.12);
+  background: rgba(255,255,255,.97); border-top: 1px solid var(--line); box-shadow: 0 -6px 20px rgba(15,27,45,.12);
   transform: translateY(110%); transition: transform .25s ease; visibility: hidden;
 }
 .sticky-cta.is-visible { transform: translateY(0); visibility: visible; }
